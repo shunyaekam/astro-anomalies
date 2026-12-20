@@ -1,0 +1,43 @@
+{
+  "independent_kernels": 400,
+  "max_independent_score": 0.5486180774552887,
+  "thermal_score": 0.6649303439029879,
+  "simulations": [
+    {
+      "injected_source_count_fraction": 0,
+      "trials": 2500,
+      "fraction_flagged": 0.0,
+      "fraction_bound_exceeded_injection": 0.0
+    },
+    {
+      "injected_source_count_fraction": 0.05,
+      "trials": 2500,
+      "fraction_flagged": 0.0028,
+      "fraction_bound_exceeded_injection": 0.0
+    },
+    {
+      "injected_source_count_fraction": 0.15,
+      "trials": 2500,
+      "fraction_flagged": 1.0,
+      "fraction_bound_exceeded_injection": 0.0
+    },
+    {
+      "injected_source_count_fraction": 0.3,
+      "trials": 2500,
+      "fraction_flagged": 1.0,
+      "fraction_bound_exceeded_injection": 0.0
+    },
+    {
+      "injected_source_count_fraction": 0.6,
+      "trials": 2500,
+      "fraction_flagged": 1.0,
+      "fraction_bound_exceeded_injection": 0.0
+    },
+    {
+      "injected_source_count_fraction": 1,
+      "trials": 2500,
+      "fraction_flagged": 1.0,
+      "fraction_bound_exceeded_injection": 0.0
+    }
+  ]
+}

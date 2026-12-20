@@ -1,0 +1,218 @@
+[
+  {
+    "file": "glg_cspec_b0_bn090902462_v00.pha",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2009/bn090902462/current/glg_cspec_b0_bn090902462_v00.pha",
+    "sha256": "62b5996245d5adee6807b32dd28454ec1a4af8ec8f78d959ac62509b271ff1e3",
+    "bytes": 495360
+  },
+  {
+    "file": "glg_cspec_b0_bn090902462_v00.rsp2",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2009/bn090902462/current/glg_cspec_b0_bn090902462_v00.rsp2",
+    "sha256": "ab8fe7290e016f96071f2e87af7226e613be641761142a7d8dd242e2a9a78c06",
+    "bytes": 515520
+  },
+  {
+    "file": "glg_cspec_b0_bn100724029_v00.pha",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2010/bn100724029/current/glg_cspec_b0_bn100724029_v00.pha",
+    "sha256": "8bc8bf001083db673523288255f1e48b06749855121053d6efe0367547a8fa8a",
+    "bytes": 699840
+  },
+  {
+    "file": "glg_cspec_b0_bn100724029_v01.rsp2",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2010/bn100724029/current/glg_cspec_b0_bn100724029_v01.rsp2",
+    "sha256": "69fdcd011c6deb2a565e82e20598d86dc2c96e41c533b7f8b8290c9927a73799",
+    "bytes": 933120
+  },
+  {
+    "file": "glg_cspec_b0_bn120526303_v00.pha",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2012/bn120526303/current/glg_cspec_b0_bn120526303_v00.pha",
+    "sha256": "38c0824de615c0c18f5ea71cfc3dfab557e33cd95b05aa2cd71525af63bbdd35",
+    "bytes": 645120
+  },
+  {
+    "file": "glg_cspec_b0_bn120526303_v00.rsp",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2012/bn120526303/current/glg_cspec_b0_bn120526303_v00.rsp",
+    "sha256": "86a1b45d3898f0f597590762ac86fdd99dd437f8a87b59c674775fe53cfcebee",
+    "bytes": 97920
+  },
+  {
+    "file": "glg_cspec_b0_bn130504978_v00.rsp2",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2013/bn130504978/current/glg_cspec_b0_bn130504978_v00.rsp2",
+    "sha256": "b3dd3ff8b14bf28731c01d8107be6a091891b426fe68c6b388568c9a50c7dd63",
+    "bytes": 849600
+  },
+  {
+    "file": "glg_cspec_b0_bn130504978_v01.pha",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2013/bn130504978/current/glg_cspec_b0_bn130504978_v01.pha",
+    "sha256": "0583ac08d27ae46986905bc4643b9f382c785eb8dfa790e2e33816f257736636",
+    "bytes": 820800
+  },
+  {
+    "file": "glg_cspec_b1_bn100826957_v00.pha",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2010/bn100826957/current/glg_cspec_b1_bn100826957_v00.pha",
+    "sha256": "cd2c3e7a7b4dd51405622dea5235c7839f9be9710aa6c388bc68d2f467f54501",
+    "bytes": 518400
+  },
+  {
+    "file": "glg_cspec_b1_bn100826957_v01.rsp2",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2010/bn100826957/current/glg_cspec_b1_bn100826957_v01.rsp2",
+    "sha256": "217c07d22985d6cb1040be91563e2cb44b960f44d259142068581caf1eaf79be",
+    "bytes": 348480
+  },
+  {
+    "file": "glg_cspec_b1_bn101123952_v00.pha",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2010/bn101123952/current/glg_cspec_b1_bn101123952_v00.pha",
+    "sha256": "51a350ef7bc77ad996109122a0b9db85de8ba3eb59433703d31ef31de3460edc",
+    "bytes": 576000
+  },
+  {
+    "file": "glg_cspec_b1_bn101123952_v01.rsp2",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2010/bn101123952/current/glg_cspec_b1_bn101123952_v01.rsp2",
+    "sha256": "a5259247ebe8e6bbf17b810a5f08e05f893db4dcf87d93dc8e7d6070182153e7",
+    "bytes": 1517760
+  },
+  {
+    "file": "glg_cspec_b1_bn130606497_v01.pha",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2013/bn130606497/current/glg_cspec_b1_bn130606497_v01.pha",
+    "sha256": "d7cde5f3c927839e6c43851acb09bdcc20345d2e386855c45cefa29416e46f7b",
+    "bytes": 944640
+  },
+  {
+    "file": "glg_cspec_b1_bn130606497_v01.rsp2",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2013/bn130606497/current/glg_cspec_b1_bn130606497_v01.rsp2",
+    "sha256": "f68d55c15052e8cb05f0f7d178b76a61e659a27c11ddceb9e982a106e59e7423",
+    "bytes": 264960
+  },
+  {
+    "file": "glg_cspec_n0_bn090902462_v00.pha",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2009/bn090902462/current/glg_cspec_n0_bn090902462_v00.pha",
+    "sha256": "6a674087291e7bd5b85914740251a8faa18e78e243ad670aa547865f7bebc1dd",
+    "bytes": 495360
+  },
+  {
+    "file": "glg_cspec_n0_bn090902462_v00.rsp2",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2009/bn090902462/current/glg_cspec_n0_bn090902462_v00.rsp2",
+    "sha256": "96300928c59e4623a378931b07ae85af3c37658b3133907587b13d6982520fbb",
+    "bytes": 515520
+  },
+  {
+    "file": "glg_cspec_n0_bn100724029_v00.pha",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2010/bn100724029/current/glg_cspec_n0_bn100724029_v00.pha",
+    "sha256": "b7d1f499ec719431b259bbdab0afee8f0ac278ff91e9d9fdf2f9720725c973a4",
+    "bytes": 699840
+  },
+  {
+    "file": "glg_cspec_n0_bn100724029_v01.rsp2",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2010/bn100724029/current/glg_cspec_n0_bn100724029_v01.rsp2",
+    "sha256": "b5fb7ad41856205680395651b19f9eba4cf8e434b186d9056a26f7933d53c3d1",
+    "bytes": 933120
+  },
+  {
+    "file": "glg_cspec_n1_bn090902462_v00.pha",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2009/bn090902462/current/glg_cspec_n1_bn090902462_v00.pha",
+    "sha256": "170baa9b618a143ac8c9b80901d3399a880d0aa09743756331ca5616a7dabc7f",
+    "bytes": 495360
+  },
+  {
+    "file": "glg_cspec_n1_bn090902462_v00.rsp2",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2009/bn090902462/current/glg_cspec_n1_bn090902462_v00.rsp2",
+    "sha256": "503a9328f45b84bf61d8ec870c76dd57a795d14803113431c748771cfd5d7a23",
+    "bytes": 515520
+  },
+  {
+    "file": "glg_cspec_n1_bn100724029_v00.pha",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2010/bn100724029/current/glg_cspec_n1_bn100724029_v00.pha",
+    "sha256": "bdc121044531b4b3d9baab8eae74d1dbb37420332be35fde917b1ac9bf780b7f",
+    "bytes": 699840
+  },
+  {
+    "file": "glg_cspec_n2_bn130504978_v00.rsp2",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2013/bn130504978/current/glg_cspec_n2_bn130504978_v00.rsp2",
+    "sha256": "2feaa3242f249d76d2addcf5f2da268e530201436925a886c968e631d9ce4ecc",
+    "bytes": 849600
+  },
+  {
+    "file": "glg_cspec_n2_bn130504978_v01.pha",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2013/bn130504978/current/glg_cspec_n2_bn130504978_v01.pha",
+    "sha256": "8b21477165ba37641503d2e2f3f6de83822afb9b0d8f5ec038bac3984e1a935e",
+    "bytes": 820800
+  },
+  {
+    "file": "glg_cspec_n4_bn120526303_v00.pha",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2012/bn120526303/current/glg_cspec_n4_bn120526303_v00.pha",
+    "sha256": "a3dbdadb5fbf652d191d0c49f93ea7c060c7da1c86f140baf33959271e3777bb",
+    "bytes": 645120
+  },
+  {
+    "file": "glg_cspec_n4_bn120526303_v00.rsp",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2012/bn120526303/current/glg_cspec_n4_bn120526303_v00.rsp",
+    "sha256": "ff45820373e6a7f930fcffd69ddaa00afa0f465d0fd47700e7ac2508338194b7",
+    "bytes": 97920
+  },
+  {
+    "file": "glg_cspec_n5_bn120526303_v00.pha",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2012/bn120526303/current/glg_cspec_n5_bn120526303_v00.pha",
+    "sha256": "72d7f260c5542e3d7da3f979b65c3ca4921635de6cbe0c6a69e1b45b915c4da9",
+    "bytes": 645120
+  },
+  {
+    "file": "glg_cspec_n7_bn100826957_v00.pha",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2010/bn100826957/current/glg_cspec_n7_bn100826957_v00.pha",
+    "sha256": "ee8c4d4d8a2bcf705894af5a7276a5587b36df64005b7bc6250ca9e3a43f27dc",
+    "bytes": 518400
+  },
+  {
+    "file": "glg_cspec_n7_bn100826957_v01.rsp2",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2010/bn100826957/current/glg_cspec_n7_bn100826957_v01.rsp2",
+    "sha256": "f76ddf28d38ab1a4adaa6d8a7a7024faa6903102504fc1dfdea12aa9b2c227fb",
+    "bytes": 348480
+  },
+  {
+    "file": "glg_cspec_n7_bn130606497_v01.pha",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2013/bn130606497/current/glg_cspec_n7_bn130606497_v01.pha",
+    "sha256": "23b5439d9647b6da7dc8b7430ac10e186c172e2259e37df1c31cc4c8b7f2b988",
+    "bytes": 944640
+  },
+  {
+    "file": "glg_cspec_n7_bn130606497_v01.rsp2",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2013/bn130606497/current/glg_cspec_n7_bn130606497_v01.rsp2",
+    "sha256": "a24cbe8de927951015c57f3bf419de4277456eee4ddc88cb0d4453152bafa596",
+    "bytes": 264960
+  },
+  {
+    "file": "glg_cspec_n8_bn100826957_v00.pha",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2010/bn100826957/current/glg_cspec_n8_bn100826957_v00.pha",
+    "sha256": "b76b0d4102237011c7080e5e1cb80b5b91d339c9319841545316444a09986205",
+    "bytes": 518400
+  },
+  {
+    "file": "glg_cspec_n8_bn130606497_v01.pha",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2013/bn130606497/current/glg_cspec_n8_bn130606497_v01.pha",
+    "sha256": "0e5589bb94e986c60bd07107fbdbc39fbace3c42f0ce8c01a03c01985c3098f9",
+    "bytes": 944640
+  },
+  {
+    "file": "glg_cspec_n9_bn101123952_v00.pha",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2010/bn101123952/current/glg_cspec_n9_bn101123952_v00.pha",
+    "sha256": "e55cc178933e17e581cdaf2c25605b051103eea40567ed29df51122d289a63b4",
+    "bytes": 576000
+  },
+  {
+    "file": "glg_cspec_n9_bn101123952_v01.rsp2",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2010/bn101123952/current/glg_cspec_n9_bn101123952_v01.rsp2",
+    "sha256": "97e6360671a6b5f0592d15cfe7dfbfbf1be3a0e5c0e5aa64ddf401e4e1bcbdad",
+    "bytes": 1517760
+  },
+  {
+    "file": "glg_cspec_n9_bn130504978_v01.pha",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2013/bn130504978/current/glg_cspec_n9_bn130504978_v01.pha",
+    "sha256": "aa50895fa1222d70f4ed1828b14cbcc708f9445b30153dcb3677d2758ac27f66",
+    "bytes": 820800
+  },
+  {
+    "file": "glg_cspec_na_bn101123952_v00.pha",
+    "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2010/bn101123952/current/glg_cspec_na_bn101123952_v00.pha",
+    "sha256": "7e79c97947ba85a07db4f4c88bcca4f0eb56472ea3d568472b6090dd86404ebd",
+    "bytes": 576000
+  }
+]

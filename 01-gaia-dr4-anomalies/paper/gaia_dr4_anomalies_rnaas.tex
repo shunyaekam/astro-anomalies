@@ -1,0 +1,81 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.90in]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,microtype}
+\usepackage[hidelinks,breaklinks=true]{hyperref}
+\emergencystretch=3em
+
+\title{\large\bfseries Four Adversarially Vetted Stellar and Binary Anomalies in Gaia DR4:\\
+A Rare Long-Period High-RV Eclipser, an Unlisted 88-Day Be-Star Binary (\texttt{HD 80211}),\\
+an Uncataloged Eccentric Solar-Twin EB, and a Large-Grain UXor Dipper}
+
+\author{Aryan Singh\\[-2pt]
+{\small School of Physical Sciences, The Open University}\\[-2pt]
+{\small \texttt{aryan.s.shisodiya@gmail.com}}}
+\date{\small December 20, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We report four multi-archive verified stellar and binary anomalies uncovered from ESA \textit{Gaia} Data Release~4 (DR4) via an explicit hunt-and-red-team workflow that cross-checks candidates against ZTF DR22/23, TESS QLP/SPOC, LAMOST DR7, 2MASS, AllWISE, Pan-STARRS1, IRSA dust maps, AAVSO VSX, and the December~2026 GAMS DR4 binary triage catalog. First, \texttt{Gaia DR4 370895959591587712} (\texttt{TIC 259103219}, $G=13.58$, LAMOST G7) exhibits only three deep eclipses ($+0.39$ to $+0.64$\,mag) across 10+~years of Gaia, ZTF ($4{,}520$ clean epochs), and TESS (75.8~days, zero eclipses), ruling out all circular periods in $[0.4, 1600]$\,d and favoring eccentric periods of $549.98$\,d or $1649.95$\,d, while Gaia DR4 RVS simultaneously records a $129.0$\,km\,s$^{-1}$ radial-velocity range ($\sigma_{\rm RV}=22.5$\,km\,s$^{-1}$, kurtosis $6.42$), pointing to a compact eclipsing hierarchical triple or an eccentric massive unseen companion. Second, \texttt{Gaia DR4 5313528758879725952} (\texttt{HD 80211} / \texttt{SS 201}, $G=10.04$), a bright cataloged Be star with strong AllWISE disk excess ($K-W4=+1.64$), hosts an unlisted $88.45\pm0.07$\,d astrometric binary orbit ($25.9\sigma$, $e=0.103$) missed by both \texttt{bh\_two\_body\_orbit} and GAMS, independently corroborated by RVS dispersion ($\sigma_{\rm RV}=37.9$\,km\,s$^{-1}$ vs.\ $33.6$\,km\,s$^{-1}$ predicted); a single high-resolution spectrum will distinguish a $5.5\,M_\odot$ dormant black hole from an LB-1/HR~6819-type Be+stripped-donor binary. Third, we solve the ephemeris of an uncataloged eccentric ($e\ge 0.43$) solar-twin eclipsing binary, \texttt{Gaia DR4 6230424592033258752} ($P=25.37977$\,d, $\phi_{\rm sec}=0.227$). Fourth, we confirm \texttt{Gaia DR4 492374848954617856} ($W4=4.85$) as a previously uncataloged non-periodic UXor dusty-disk dipper with large-grain gray reddening in both Gaia and ZTF. We also document our falsified candidates, including an apparent conjunction-season microlensing event recovered as \texttt{OGLE-2017-BLG-1495}, to illustrate the necessity of multi-survey red-teaming in early DR4 mining.
+\end{abstract}
+
+\section{Method and Adversarial Falsification Protocol}
+Following the public release of \textit{Gaia} DR4 on 2026~December~2, we conducted parallel exploratory searches of DR4 non-single-star (\texttt{nss\_two\_body\_orbit}, \texttt{nss\_masses}, \texttt{nss\_multiple\_orbits}) and variability tables (\texttt{vari\_summary}, \texttt{vari\_compact\_companion}, \texttt{vari\_microlensing}, \texttt{vari\_rad\_vel\_statistics}), explicitly excluding \texttt{gaiadr4.bh\_two\_body\_orbit}, \texttt{gaiadr4.gaia\_exoplanet\_candidates}, and \texttt{gaiadr3.nss\_two\_body\_orbit}. Ten initial candidates passing internal DR4 quality cuts were then subjected to an independent adversarial red-team audit incorporating downloaded Gaia DR4 DataLink epoch astrometry and photometry, ZTF DR22/23 light curves, TESS QLP/SPOC light curves, CfA VizieR multi-catalog queries (VSX, ASAS-SN, 2MASS, AllWISE, Pan-STARRS1, LAMOST DR7, APOGEE, GALAH, RAVE, SB9), IRSA Schlegel/Schlafly--Finkbeiner extinction upper limits, Mann et al.\ (2019) empirical $M_K$--mass recalibrations, and the December~2026 GAMS DR4 binary triage catalog \cite{shahaf2026gams}.
+
+This red-team stage eliminated or downgraded several seemingly compelling candidates: (i) \texttt{Gaia DR4 4043644948253598720}, an apparent unalerted 2017~November~11 bulge microlensing peak with 18 high-SNR Gaia epochs, matched \texttt{OGLE-2017-BLG-1495} / \texttt{KMT-2017-BLG-1541} / \texttt{MOA-2017-BLG-493} to $0.01''$; (ii) \texttt{Gaia DR4 5205829602066521472} (\texttt{TYC 9222-01825-1}, $G=10.89$) resolved via six TESS sectors into an eccentric twin-F eclipsing binary ($P=19.04451$\,d, $|e\cos\omega|=0.328$) already flagged in TESS-SPOC DVT; (iii) \texttt{Gaia DR4 1507664470155950464} was downgraded due to $P=2547$\,d exceeding the $1963$\,d DR4 baseline ($0.77$ cycles), a missed DR3 \texttt{Acceleration7} solution, and a $7\times$ GSP-Phot $A_G$ overestimate; and (iv) three additional dark compact-object candidates (\texttt{3557553645007308800}, \texttt{4274206214370247936}, \texttt{2852194430161948544}) were found to be already auto-triaged in GAMS \cite{shahaf2026gams} (with \texttt{4274206214370247936} also noted in early December~2026 lists). Notably, \texttt{3557553645007308800} remains an exceptionally clean, individually unstudied $82.5\sigma$ ($1.96$-cycle, $\mathrm{gof}=-0.74$) halo turnoff binary ($[\mathrm{M/H}]=-1.75$, $v_{\rm tan}=193$\,km\,s$^{-1}$, $M_2=1.37\,M_\odot$) where a double main-sequence inner triple is excluded by the 12\,Gyr halo turnoff mass.
+
+\section{Four Surviving Vetted Anomalies}
+
+\begin{table}[t]
+\centering
+\caption{Summary of the four vetted Gaia DR4 discoveries surviving adversarial multi-archive red-teaming.}
+\label{tab:summary}
+\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llllll@{}}
+\toprule
+Gaia DR4 \texttt{source\_id} & Alt.\ ID & RA, Dec (ICRS) & $G$ (mag) & $d$ (pc) & Key Finding / Classification \\
+\midrule
+\texttt{370895959591587712} & \texttt{TIC 259103219} & $16.00367,\,+39.62133$ & $13.58$ & $836$ & 3 eclipses in 10\,yr ($P=550/1650$\,d) + $129$\,km\,s$^{-1}$ RVS \\
+\texttt{5313528758879725952} & \texttt{HD 80211} / \texttt{SS 201} & $139.15593,\,-50.93550$ & $10.04$ & $1786$ & Unlisted $88.45$\,d Be binary ($25.9\sigma$, BH vs.\ stripped donor) \\
+\texttt{6230424592033258752} & \texttt{TIC 309517678} & $223.18589,\,-23.02598$ & $14.01$ & $600$ & Uncataloged eccentric solar-twin EB ($P=25.37977$\,d, $e\ge 0.43$) \\
+\texttt{492374848954617856} & \texttt{UCAC4 782-008623} & $45.45642,\,+66.22142$ & $14.65$ & $1048$ & Uncataloged UXor dusty-disk dipper ($W4=4.85$, gray dust) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsection{\texttt{Gaia DR4 370895959591587712}: A 10-Year Rare-Eclipse System with High-Kurtosis RVS Variability}
+\texttt{Gaia DR4 370895959591587712} (\texttt{TIC 259103219}, \texttt{LAMOST J010400.86+393716.8}) is an isolated G7 star ($d=836$\,pc, $\mathrm{RUWE}=1.123$, single faint neighbor $G=19.5$ at $10.1''$, no AllWISE IR excess) confirmed spectroscopically by archival LAMOST DR7 LRS (\texttt{ObsID 82115150}, $\mathrm{SNR}_r=50.6$, $\mathrm{RV}=-23.7\pm4.4$\,km\,s$^{-1}$). It is absent from VSX, ASAS-SN, TESS-EB, DR3/DR4 \texttt{vari\_eclipsing\_binary}, NSS, and GAMS.
+
+Across 10+~years of Gaia DR4 (71~epochs, baseline $\mathrm{MAD}=1.3$\,mmag), ZTF DR22/23 ($4{,}520$ clean epochs over $1{,}127$ nights), and TESS QLP Sectors 17, 57, and 84 ($75.8$ continuous days, zero eclipses), only three eclipses occur: (1) BJD~$2457726.017$ (2016~Dec~3), a resolved 7.9\,hr $+0.638$\,mag Gaia eclipse across four consecutive $\mathrm{SNR}\approx 1000$ transits showing monotonic reddening ($\Delta(BP-RP)=+0.024$ to $+0.038$); (2) BJD~$2459125.885$ ($+1399.87$\,d), $+0.446$\,mag in ZTF $zg$ confirmed across two independent fields; and (3) BJD~$2459375.962$ ($+250.08$\,d), $+0.385$\,mag in ZTF $zr$ across five clean frames. The interval ratio $1399.87 / 250.08 = 5.598$ excludes every circular or equally spaced period in $[0.4, 1600]$\,d against the $4{,}503$ flat out-of-eclipse epochs. TESS and flat ZTF vetoes eliminate $P=183.33$, $466.62$, and $1399.87$\,d, leaving two clean eccentric two-phase periods: $P=549.982$\,d ($|e\cos\omega|\approx 0.07$) or $P=1649.945$\,d ($|e\cos\omega|\approx 0.55$).
+
+Crucially, Gaia DR4 RVS ($N_{\rm tr}=38$, $\mathrm{SNR}_{\rm exp}=13.9$, \texttt{rv\_single\_outlier\_probability}$=0.00$, \texttt{rv\_assumed\_sb2}$=$\texttt{False}) measures a $128.95$\,km\,s$^{-1}$ velocity range ($-49.0$ to $+80.0$\,km\,s$^{-1}$), $\sigma_{\rm RV}=22.48$\,km\,s$^{-1}$ ($\mathrm{MAD}=17.36$\,km\,s$^{-1}$, $2.72\times$ RMS error), skewness $+1.78$, and excess kurtosis $+6.42$, alongside a $2.3\sigma$ DR4--DR3 parallax shift. If produced by a single binary with $P\ge 550$\,d, $\sigma_{\rm RV}\approx 22.5$\,km\,s$^{-1}$ implies a mass function $f(M)\approx 1.2\text{--}4.7\,M_\odot$, far too massive for a normal main-sequence eclipser. Thus \texttt{370895959591587712} is either a compact eclipsing hierarchical triple (an unresolved short-period inner binary driving the high-kurtosis RVs, eclipsed on a $1.5\text{--}4.5$\,yr eccentric outer orbit) or an extreme-eccentricity binary with an opaque/extended occulter.
+
+\subsection{\texttt{Gaia DR4 5313528758879725952} (\texttt{HD 80211}): An Unlisted 88.45-Day Be-Star Binary}
+\texttt{HD 80211} (\texttt{SS 201}, \texttt{TIC 391711241}, $G=10.043$, $d=1.79$\,kpc) is a bright B-type giant ($T_{\rm eff}\approx 11.8$\,kK, $\log g\approx 3.0$) previously cataloged as a weak emission-line Be star \cite{ss1977} with no published orbit. Gaia DR4 reports a clean $25.9\sigma$ astrometric orbit ($P=88.45\pm0.07$\,d, $e=0.103\pm0.065$, $i=54.6^\circ$, $a_0=0.291\pm0.011$\,mas, $\mathrm{gof}=1.36$, $\mathrm{tuwe}=0.945$) that was omitted from \texttt{bh\_two\_body\_orbit} and rejected by GAMS (\texttt{m1\_outside\_limits}). Using the zero-point-corrected parallax ($\varpi_{\rm corr}=0.6176$\,mas), the astrometric mass function is $f(M)=1.782\,M_\odot$ (giving $M_2=5.47\,M_\odot$ for $M_1=4.11\,M_\odot$). Independently, Gaia DR4 RVS (23~transits, clean $\mathrm{CCF}_{\max}=0.527$) gives $\sigma_{\rm RV}=37.85$\,km\,s$^{-1}$, agreeing within $12.8\%$ with the astrometric prediction $K_1/\sqrt{2}=33.6$\,km\,s$^{-1}$.
+
+Red-team diagnostics uncover a strong AllWISE mid-IR Be-disk excess ($K-W4=+1.64$, $W1-W2=+0.12$, $W2-W3=+0.58$) and fast TESS pulsations ($P=0.1615$\,d). This mirrors the exact observational anatomy of \texttt{LB-1} and \texttt{HR 6819} \cite{shenar2020,elbadry2020}: if the luminous $T_{\rm eff}\approx 11.8$\,kK star is instead a bloated, stripped post-mass-transfer donor ($M_1\approx 0.6\,M_\odot$), the companion mass drops to $M_2\approx 2.7\,M_\odot$ (dark) or $3.5\text{--}5.4\,M_\odot$ (a normal B5--B8Ve star with photocenter dilution). Conversely, if optical line profiles confirm a normal $\sim 4\,M_\odot$ B giant with no secondary B-star lines, \texttt{HD 80211} is a bright missed Be+black hole binary. At $G=10.0$, a single high-resolution optical spectrum decisively separates these two rare regimes.
+
+\subsection{\texttt{Gaia DR4 6230424592033258752} and \texttt{492374848954617856}}
+\textbf{\texttt{Gaia DR4 6230424592033258752}} (\texttt{TIC 309517678}, $G=14.005$, $d=600$\,pc, $T_{\rm eff}=5549$\,K, $M_1=1.00\,M_\odot$) is absent from VSX, TESS-EB, ASAS-SN, and DR3/DR4 \texttt{vari\_eclipsing\_binary}. Combining Gaia DR4 (56~epochs), ZTF DR22/23 (351~clean epochs), and TESS Sectors 11, 38, and 91 locks all 16 observed eclipses onto an eccentric detached ephemeris: $P=25.37977$\,d, $T_{0,\rm pri}=\mathrm{BJD}\,2458601.0321$, primary depth $+0.76$\,mag ($G$), and secondary depth $+0.20\text{--}0.22$\,mag at phase $\phi_{\rm sec}=0.227$ ($|e\cos\omega|=0.428$, $e\ge 0.43$). Its DR4 RVS dispersion ($\sigma_{\rm RV}=35.9$\,km\,s$^{-1}$) matches a normal $M_2\approx 0.9\,M_\odot$ companion.
+
+\textbf{\texttt{Gaia DR4 492374848954617856}} (\texttt{UCAC4 782-008623}, $G=14.647$, $d=1048$\,pc, $T_{\rm eff}=7751$\,K) exhibits a strong hot- and warm-dust SED ($H-K=+0.76$, AllWISE $W4=4.846$, $W1-W4=+5.22$, quality \texttt{AAAA}, $\mathrm{ccf}=0$). Although previously listed as a static IR YSO candidate \cite{marton2016,marton2019}, its variability is uncataloged in VSX and missed by \texttt{vari\_yso}. Gaia DR4 (139~epochs) and ZTF DR22/23 ($1{,}256$ clean epochs) reveal $\sim 10$ non-periodic occultations up to $+1.07$\,mag—including an exact real-time overlap on 2019~Dec~14 (Gaia $G=+0.743$\,mag followed 27~minutes later by ZTF $zg=+0.96$\,mag)—with flatter-than-ISM gray reddening in both Gaia ($A_G/E(BP-RP)\approx 3.5\text{--}4.2$) and ZTF ($\Delta zg/\Delta zr=0.83\text{--}1.26$ vs.\ ISM~$1.40$), diagnostic of micron-scale circumstellar grain growth.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures/final_redteamed_discoveries.png}
+\caption{Multi-archive observational evidence for the vetted Gaia DR4 discoveries: (A) 10-year Gaia+ZTF+TESS light curve of \texttt{370895959591587712} showing the three rare eclipses and zoomed 8\,hr Gaia transit; (B) astrometric companion mass curve and sky-projected 88.45\,d orbit for \texttt{HD 80211} comparing the BH and LB-1/HR~6819 stripped-donor branches; (C) 10-year Gaia+ZTF UXor light curve of \texttt{492374848954617856}; and (D) empirical Mann+2019 recalibrated compact-object masses for the accompanying GAMS-triaged astrometric systems.}
+\label{fig:main}
+\end{figure}
+
+\begin{thebibliography}{9}\setlength{\itemsep}{1pt}\footnotesize
+\bibitem{shahaf2026gams} Shahaf, S., El-Badry, K., Mazeh, T., et al.\ 2026, arXiv:2612.15890 (GAMS DR4 Catalog).
+\bibitem{ss1977} Stephenson, C.~B., \& Sanduleak, N.\ 1977, ApJS, 33, 459 (\texttt{SS 201}).
+\bibitem{shenar2020} Shenar, T., Bodensteiner, J., Abdul-Masih, M., et al.\ 2020, A\&A, 639, L6.
+\bibitem{elbadry2020} El-Badry, K., \& Quataert, E.\ 2020, MNRAS, 493, L22.
+\bibitem{marton2016} Marton, G., T\'oth, L.~V., Paladini, R., et al.\ 2016, MNRAS, 458, 3479.
+\bibitem{marton2019} Marton, G., \'Abrah\'am, P., Szegedi-Elek, E., et al.\ 2019, MNRAS, 487, 2522.
+\end{thebibliography}
+
+\end{document}

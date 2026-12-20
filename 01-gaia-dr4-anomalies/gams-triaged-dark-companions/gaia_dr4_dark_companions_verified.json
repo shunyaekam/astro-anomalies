@@ -1,0 +1,755 @@
+{
+  "generated_utc": "2026-12-17T20:45:22Z",
+  "candidates": [
+    {
+      "source_id": 1328877935244212608,
+      "label": "Hercules K6V + 1.45-1.69 Msun Dark Companion",
+      "ra": 243.92239,
+      "dec": 34.157904,
+      "predicted_k1_kms": 18.954,
+      "predicted_delta_rv_kms": 37.908,
+      "gaia_dr4_orbit": {
+        "solution_type": "Orbital",
+        "period": 904.706554710692,
+        "period_error": 4.226047,
+        "eccentricity": 0.6386734742294424,
+        "eccentricity_error": 0.037669007,
+        "semi_major_axis": 2.310676031012897,
+        "semi_major_axis_error": 0.07579923,
+        "inclination": 135.24233633318113,
+        "inclination_error": 2.694424,
+        "parallax": 1.3414325996260732,
+        "parallax_error": 0.040676102,
+        "t_periastron": -329.92284872203993,
+        "arg_periastron": 325.25754238386287,
+        "pos_ascending_node": 129.56243968920364,
+        "significance": 30.484163,
+        "gof": -0.07239404,
+        "tuwe": 0.9921779,
+        "astrometric_n_good_obs_al": 776,
+        "astrometric_n_obs_al": 838,
+        "efficiency": 0.37987447,
+        "flags": 0
+      },
+      "gaia_dr4_masses": {
+        "solution_id": 4329405996008407073,
+        "source_id": 1328877935244212608,
+        "m1": 0.58546,
+        "m1_lower": 0.5732443,
+        "m1_upper": 0.59907186,
+        "m2": 1.4542435,
+        "m2_lower": 1.3469945,
+        "m2_upper": 1.5784602,
+        "fluxratio": null,
+        "fluxratio_lower": 0.0,
+        "fluxratio_upper": 0.0,
+        "combination_method": "ORBITAL_M1",
+        "m1_ref": "IsocLum_A0map_MHphot",
+        "flag": null,
+        "exoplanet_candidate_hrd_proba": 0.0,
+        "lowmass_candidate_hrd_proba": 0.0,
+        "correlations": null
+      },
+      "gaia_dr4_ap_xp": {
+        "teff_gspphot": 4303.686,
+        "logg_gspphot": 4.6293,
+        "mh_gspphot": 0.1743,
+        "ag_gspphot": 0.2573,
+        "ebpminrp_gspphot": 0.1277,
+        "radius_gspphot": 0.6699,
+        "lum_flame": 0.13686958,
+        "mass_flame": 0.70250314
+      },
+      "all_source_rvs": {
+        "source_id": 1328877935244212608,
+        "radial_velocity_single": -126.06756,
+        "radial_velocity_single_error": 19.598196,
+        "rv_nb_transits": 45,
+        "grvs_mag": 16.555277,
+        "rvs_spec_sig_to_noise": 1.3338935
+      },
+      "sdss16_photometry": {
+        "<zph>": null,
+        "DE_ICRS": 34.157985,
+        "MJD": 52788.2163,
+        "Q": 3.0,
+        "RA_ICRS": 243.922391,
+        "SDSS16": "SDSS J161541.37+340928.7",
+        "Sp-ID": null,
+        "class": 6.0,
+        "clean": 0.0,
+        "e_DE_ICRS": 0.002,
+        "e_RA_ICRS": 0.002,
+        "e_gmag": 0.006,
+        "e_imag": 0.005,
+        "e_rmag": 0.005,
+        "e_umag": 0.072,
+        "e_zmag": 0.008,
+        "e_zph": null,
+        "e_zsp": null,
+        "f_zsp": null,
+        "gmag": 18.193,
+        "imag": 16.504,
+        "mode": 3.0,
+        "objID": 1.2376625000081656e+18,
+        "rmag": 17.0,
+        "umag": 20.7,
+        "zmag": 16.219,
+        "zph": null,
+        "zsp": null
+      },
+      "allwise_photometry": {
+        "2M": "2M",
+        "AllWISE": "J161541.37+340928.6",
+        "DEJ2000": 34.1579467,
+        "Hmag": 14.465,
+        "Im": "Im",
+        "Jmag": 15.185,
+        "Kmag": 14.297,
+        "RAJ2000": 243.9223976,
+        "W1mag": 14.207,
+        "W2mag": 14.268,
+        "W3mag": 12.891,
+        "W4mag": 9.055,
+        "ccf": 0.0,
+        "d2M": 0.15,
+        "e_Hmag": 0.05,
+        "e_Jmag": 0.043,
+        "e_Kmag": 0.063,
+        "e_W1mag": 0.026,
+        "e_W2mag": 0.04,
+        "e_W3mag": null,
+        "e_W4mag": null,
+        "e_pmDE": 112.0,
+        "e_pmRA": 103.0,
+        "ex": 0.0,
+        "pmDE": 339.0,
+        "pmRA": -93.0,
+        "qph": "AAUU",
+        "var": "00nn"
+      },
+      "toorus_receipts": {
+        "sdss16": {
+          "receipt": {
+            "claim_boundary": {
+              "evidence_kind": "archive",
+              "unestablished": "Does not by itself constitute physical confirmation, causal proof, or independent fresh instrument acquisition outside the recorded query scope.",
+              "unverified": "Systematic cross-catalog astrometric offsets or unindexed table partitions.",
+              "verified": "Live CDS VizieR cone search on catalog V/154/sdss16 normalized from ASU-TSV to JSON."
+            },
+            "claim_scope": "vizier_catalog_cone_search",
+            "created_at": "2026-12-17T20:45:46.324772Z",
+            "endpoint_id": "vizier.catalog.query",
+            "evidence_kind": "archive",
+            "input_sha256": "2523c1eb0a7d74cfe6527b1c2d5ff1dc524a6bda013c73d5fcec2618582211d1",
+            "inputs": {
+              "catalog": "V/154/sdss16",
+              "dec": 34.157904,
+              "limit": 2,
+              "ra": 243.92239,
+              "radius_arcsec": 5.0
+            },
+            "negative_controls": [
+              {
+                "detail": "Returned 2 row(s) from VizieR catalog V/154/sdss16.",
+                "name": "vizier_matches_found",
+                "passed": true
+              }
+            ],
+            "output_sha256": "3a66fbae8f648a890fb27a673ffa4a0482b626ffee114087eff402690603753d",
+            "outputs": {
+              "catalog": "V/154/sdss16",
+              "columns": [
+                "objID",
+                "RA_ICRS",
+                "DE_ICRS",
+                "mode",
+                "class",
+                "clean",
+                "e_RA_ICRS",
+                "e_DE_ICRS",
+                "umag",
+                "gmag",
+                "rmag",
+                "imag",
+                "zmag",
+                "e_umag",
+                "e_gmag",
+                "e_rmag",
+                "e_imag",
+                "e_zmag",
+                "zsp",
+                "e_zsp"
+              ],
+              "row_count": 2
+            },
+            "provider_refs": [
+              {
+                "catalog": "V/154/sdss16",
+                "name": "CDS VizieR CfA Mirror",
+                "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+              }
+            ],
+            "receipt_sha256": "efe3f22aa739e31f0b529fe9337b928b8f214c71b8f71792bd1404d2b626f1fb",
+            "replay_command": "toorus call vizier.catalog.query",
+            "schema_version": "toorus.empirical_receipt.v1"
+          },
+          "verified": true
+        },
+        "allwise": {
+          "receipt": {
+            "claim_boundary": {
+              "evidence_kind": "archive",
+              "unestablished": "Does not by itself constitute physical confirmation, causal proof, or independent fresh instrument acquisition outside the recorded query scope.",
+              "unverified": "Systematic cross-catalog astrometric offsets or unindexed table partitions.",
+              "verified": "Live CDS VizieR cone search on catalog II/328/allwise normalized from ASU-TSV to JSON."
+            },
+            "claim_scope": "vizier_catalog_cone_search",
+            "created_at": "2026-12-17T20:45:49.183793Z",
+            "endpoint_id": "vizier.catalog.query",
+            "evidence_kind": "archive",
+            "input_sha256": "4b87eebdfcede68972ecbc4a8b2fd4d7add75a60c49474d73b861122e620d807",
+            "inputs": {
+              "catalog": "II/328/allwise",
+              "dec": 34.157904,
+              "limit": 2,
+              "ra": 243.92239,
+              "radius_arcsec": 6.0
+            },
+            "negative_controls": [
+              {
+                "detail": "Returned 1 row(s) from VizieR catalog II/328/allwise.",
+                "name": "vizier_matches_found",
+                "passed": true
+              }
+            ],
+            "output_sha256": "4e17d44d6258bd83d92a9bc921d3498f65c4033222a2905234e3632e9590d8f3",
+            "outputs": {
+              "catalog": "II/328/allwise",
+              "columns": [
+                "AllWISE",
+                "RAJ2000",
+                "DEJ2000",
+                "Im",
+                "W1mag",
+                "e_W1mag",
+                "W2mag",
+                "e_W2mag",
+                "W3mag",
+                "e_W3mag",
+                "W4mag",
+                "e_W4mag",
+                "Jmag",
+                "e_Jmag",
+                "Hmag",
+                "e_Hmag",
+                "Kmag",
+                "e_Kmag",
+                "ccf",
+                "ex"
+              ],
+              "row_count": 1
+            },
+            "provider_refs": [
+              {
+                "catalog": "II/328/allwise",
+                "name": "CDS VizieR CfA Mirror",
+                "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+              }
+            ],
+            "receipt_sha256": "64a7b87b8405aa4ad6e447ad3fbc1c8123ee6e00aeee8a5a535dcefabb768724",
+            "replay_command": "toorus call vizier.catalog.query",
+            "schema_version": "toorus.empirical_receipt.v1"
+          },
+          "verified": true
+        },
+        "lamost": {
+          "receipt": {
+            "claim_boundary": {
+              "evidence_kind": "archive",
+              "unestablished": "Does not by itself constitute physical confirmation, causal proof, or independent fresh instrument acquisition outside the recorded query scope.",
+              "unverified": "Systematic cross-catalog astrometric offsets or unindexed table partitions.",
+              "verified": "Live CDS VizieR cone search on catalog V/156/dr7lrs normalized from ASU-TSV to JSON."
+            },
+            "claim_scope": "vizier_catalog_cone_search",
+            "created_at": "2026-12-17T20:45:50.530249Z",
+            "endpoint_id": "vizier.catalog.query",
+            "evidence_kind": "archive",
+            "input_sha256": "8a2bb9a58c6725fb52e5c6df3409b3758258d4b3ce0a2bae348c557435a96f22",
+            "inputs": {
+              "catalog": "V/156/dr7lrs",
+              "dec": 34.157904,
+              "limit": 2,
+              "ra": 243.92239,
+              "radius_arcsec": 6.0
+            },
+            "negative_controls": [
+              {
+                "detail": "Returned 2 row(s) from VizieR catalog V/156/dr7lrs.",
+                "name": "vizier_matches_found",
+                "passed": true
+              }
+            ],
+            "output_sha256": "c62c99ff58b1084470301bae72cf7a0ce3e24693ec58da04cf31b72c1443abab",
+            "outputs": {
+              "catalog": "V/156/dr7lrs",
+              "columns": [
+                "sp",
+                "ObsID",
+                "Target",
+                "PlanId",
+                "RAJ2000",
+                "DEJ2000",
+                "snru",
+                "snrg",
+                "snrr",
+                "snri",
+                "snrz",
+                "magType",
+                "mag1",
+                "mag2",
+                "mag3",
+                "mag4",
+                "mag5",
+                "mag6",
+                "mag7"
+              ],
+              "row_count": 2
+            },
+            "provider_refs": [
+              {
+                "catalog": "V/156/dr7lrs",
+                "name": "CDS VizieR CfA Mirror",
+                "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+              }
+            ],
+            "receipt_sha256": "cb1f50f03a93ea5886642f1e3cb39d01743d1cf27b342426596bfabcd13d8efd",
+            "replay_command": "toorus call vizier.catalog.query",
+            "schema_version": "toorus.empirical_receipt.v1"
+          },
+          "verified": true
+        },
+        "galex": {
+          "receipt": {
+            "claim_boundary": {
+              "evidence_kind": "archive",
+              "unestablished": "Does not by itself constitute physical confirmation, causal proof, or independent fresh instrument acquisition outside the recorded query scope.",
+              "unverified": "Systematic cross-catalog astrometric offsets or unindexed table partitions.",
+              "verified": "Live CDS VizieR cone search on catalog II/335/galex_ais normalized from ASU-TSV to JSON."
+            },
+            "claim_scope": "vizier_catalog_cone_search",
+            "created_at": "2026-12-17T20:45:54.713972Z",
+            "endpoint_id": "vizier.catalog.query",
+            "evidence_kind": "archive",
+            "input_sha256": "d9d10dd6da980f2f52620afb199bf74cb8196319c279d54bf2f46e662a3f55e5",
+            "inputs": {
+              "catalog": "II/335/galex_ais",
+              "dec": 34.157904,
+              "limit": 2,
+              "ra": 243.92239,
+              "radius_arcsec": 6.0
+            },
+            "negative_controls": [
+              {
+                "detail": "Returned 0 row(s) from VizieR catalog II/335/galex_ais.",
+                "name": "vizier_matches_found",
+                "passed": false
+              }
+            ],
+            "output_sha256": "3d3d47c5ef104772a51390e8ac301e3e482633243f824bbef902813fdd85c9d1",
+            "outputs": {
+              "catalog": "II/335/galex_ais",
+              "columns": [],
+              "row_count": 0
+            },
+            "provider_refs": [
+              {
+                "catalog": "II/335/galex_ais",
+                "name": "CDS VizieR CfA Mirror",
+                "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+              }
+            ],
+            "receipt_sha256": "c7ffd3783cd1de4f05c50762040f2770d153710f6bc555b3b2f00405417780a5",
+            "replay_command": "toorus call vizier.catalog.query",
+            "schema_version": "toorus.empirical_receipt.v1"
+          },
+          "verified": true
+        }
+      },
+      "followup_ephemeris_2027_2029": {
+        "next_periastron_utc": "2028-12-24",
+        "rv_max_date_utc": "2029-01-09",
+        "rv_max_offset_kms": 28.9,
+        "rv_min_date_utc": "2028-06-09",
+        "rv_min_offset_kms": -9.01,
+        "predicted_delta_rv_kms": 37.91
+      }
+    },
+    {
+      "source_id": 838400126104355456,
+      "label": "Ursa Major Halo Subdwarf ([M/H]=-1.08, vtan=127 km/s) + 1.45-1.58 Msun Dark Companion",
+      "ra": 171.923211,
+      "dec": 50.952374,
+      "predicted_k1_kms": 27.164,
+      "predicted_delta_rv_kms": 54.328,
+      "gaia_dr4_orbit": {
+        "solution_type": "Orbital",
+        "period": 384.7056766405037,
+        "period_error": 1.217235,
+        "eccentricity": 0.3827254692047916,
+        "eccentricity_error": 0.04962549,
+        "semi_major_axis": 1.1277444411835833,
+        "semi_major_axis_error": 0.047313187,
+        "inclination": 113.64571567942981,
+        "inclination_error": 1.84426,
+        "parallax": 1.164098137784219,
+        "parallax_error": 0.04949217,
+        "t_periastron": 192.14498010080922,
+        "arg_periastron": 111.96930062660711,
+        "pos_ascending_node": 134.31669132431813,
+        "significance": 23.835732,
+        "gof": 0.44358853,
+        "tuwe": 0.9519743,
+        "astrometric_n_good_obs_al": 1023,
+        "astrometric_n_obs_al": 1102,
+        "efficiency": 0.3599509,
+        "flags": 0
+      },
+      "gaia_dr4_masses": {
+        "solution_id": 4329405996008407073,
+        "source_id": 838400126104355456,
+        "m1": 0.61738265,
+        "m1_lower": 0.6077237,
+        "m1_upper": 0.625633,
+        "m2": 1.4487084,
+        "m2_lower": 1.2729205,
+        "m2_upper": 1.6594182,
+        "fluxratio": null,
+        "fluxratio_lower": 0.0,
+        "fluxratio_upper": 0.0,
+        "combination_method": "ORBITAL_M1",
+        "m1_ref": "IsocLum_A0map_MHphot",
+        "flag": null,
+        "exoplanet_candidate_hrd_proba": 0.0,
+        "lowmass_candidate_hrd_proba": 0.0,
+        "correlations": null
+      },
+      "gaia_dr4_ap_xp": {
+        "teff_gspphot": 5073.598,
+        "logg_gspphot": 4.7229,
+        "mh_gspphot": -1.0753,
+        "ag_gspphot": -0.0822,
+        "ebpminrp_gspphot": -0.0417,
+        "radius_gspphot": 0.5662,
+        "lum_flame": 0.19021237,
+        "mass_flame": 0.6189848
+      },
+      "all_source_rvs": {
+        "source_id": 838400126104355456,
+        "radial_velocity_single": -101.607605,
+        "radial_velocity_single_error": 11.556785,
+        "rv_nb_transits": 66,
+        "grvs_mag": 15.618255,
+        "rvs_spec_sig_to_noise": 1.9310079
+      },
+      "sdss16_photometry": {
+        "<zph>": null,
+        "DE_ICRS": 50.952497,
+        "MJD": 52263.4006,
+        "Q": 3.0,
+        "RA_ICRS": 171.92337,
+        "SDSS16": "SDSS J112741.60+505708.9",
+        "Sp-ID": null,
+        "class": 6.0,
+        "clean": 0.0,
+        "e_DE_ICRS": 0.001,
+        "e_RA_ICRS": 0.001,
+        "e_gmag": 0.004,
+        "e_imag": 0.005,
+        "e_rmag": 0.004,
+        "e_umag": 0.013,
+        "e_zmag": 0.006,
+        "e_zph": null,
+        "e_zsp": null,
+        "f_zsp": null,
+        "gmag": 16.694,
+        "imag": 15.96,
+        "mode": 3.0,
+        "objID": 1.2376576284518646e+18,
+        "rmag": 16.155,
+        "umag": 18.04,
+        "zmag": 15.893,
+        "zph": null,
+        "zsp": null
+      },
+      "allwise_photometry": {
+        "2M": "2M",
+        "AllWISE": "J112741.58+505708.7",
+        "DEJ2000": 50.9524389,
+        "Hmag": 14.541,
+        "Im": "Im",
+        "Jmag": 14.937,
+        "Kmag": 14.458,
+        "RAJ2000": 171.9232787,
+        "W1mag": 14.471,
+        "W2mag": 14.566,
+        "W3mag": 12.824,
+        "W4mag": 8.817,
+        "ccf": 0.0,
+        "d2M": 0.193,
+        "e_Hmag": 0.055,
+        "e_Jmag": 0.035,
+        "e_Kmag": 0.068,
+        "e_W1mag": 0.028,
+        "e_W2mag": 0.048,
+        "e_W3mag": null,
+        "e_W4mag": null,
+        "e_pmDE": 144.0,
+        "e_pmRA": 134.0,
+        "ex": 0.0,
+        "pmDE": 10.0,
+        "pmRA": 82.0,
+        "qph": "AAUU",
+        "var": "00nn"
+      },
+      "toorus_receipts": {
+        "sdss16": {
+          "receipt": {
+            "claim_boundary": {
+              "evidence_kind": "archive",
+              "unestablished": "Does not by itself constitute physical confirmation, causal proof, or independent fresh instrument acquisition outside the recorded query scope.",
+              "unverified": "Systematic cross-catalog astrometric offsets or unindexed table partitions.",
+              "verified": "Live CDS VizieR cone search on catalog V/154/sdss16 normalized from ASU-TSV to JSON."
+            },
+            "claim_scope": "vizier_catalog_cone_search",
+            "created_at": "2026-12-17T20:46:21.456298Z",
+            "endpoint_id": "vizier.catalog.query",
+            "evidence_kind": "archive",
+            "input_sha256": "c111b77842fb05fa972800c1faf4571a2d633070582a04c2a6e10d16cd9a07d3",
+            "inputs": {
+              "catalog": "V/154/sdss16",
+              "dec": 50.952374,
+              "limit": 2,
+              "ra": 171.923211,
+              "radius_arcsec": 5.0
+            },
+            "negative_controls": [
+              {
+                "detail": "Returned 2 row(s) from VizieR catalog V/154/sdss16.",
+                "name": "vizier_matches_found",
+                "passed": true
+              }
+            ],
+            "output_sha256": "3a66fbae8f648a890fb27a673ffa4a0482b626ffee114087eff402690603753d",
+            "outputs": {
+              "catalog": "V/154/sdss16",
+              "columns": [
+                "objID",
+                "RA_ICRS",
+                "DE_ICRS",
+                "mode",
+                "class",
+                "clean",
+                "e_RA_ICRS",
+                "e_DE_ICRS",
+                "umag",
+                "gmag",
+                "rmag",
+                "imag",
+                "zmag",
+                "e_umag",
+                "e_gmag",
+                "e_rmag",
+                "e_imag",
+                "e_zmag",
+                "zsp",
+                "e_zsp"
+              ],
+              "row_count": 2
+            },
+            "provider_refs": [
+              {
+                "catalog": "V/154/sdss16",
+                "name": "CDS VizieR CfA Mirror",
+                "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+              }
+            ],
+            "receipt_sha256": "db68bbf8304fed79a14fba03f226ec7e880e3ece8959ab87bcce38e170519e91",
+            "replay_command": "toorus call vizier.catalog.query",
+            "schema_version": "toorus.empirical_receipt.v1"
+          },
+          "verified": true
+        },
+        "allwise": {
+          "receipt": {
+            "claim_boundary": {
+              "evidence_kind": "archive",
+              "unestablished": "Does not by itself constitute physical confirmation, causal proof, or independent fresh instrument acquisition outside the recorded query scope.",
+              "unverified": "Systematic cross-catalog astrometric offsets or unindexed table partitions.",
+              "verified": "Live CDS VizieR cone search on catalog II/328/allwise normalized from ASU-TSV to JSON."
+            },
+            "claim_scope": "vizier_catalog_cone_search",
+            "created_at": "2026-12-17T20:46:25.219921Z",
+            "endpoint_id": "vizier.catalog.query",
+            "evidence_kind": "archive",
+            "input_sha256": "93714f1a000595567ade1842b64bfab0a369432a0188257978f5cbea5be9ea55",
+            "inputs": {
+              "catalog": "II/328/allwise",
+              "dec": 50.952374,
+              "limit": 2,
+              "ra": 171.923211,
+              "radius_arcsec": 6.0
+            },
+            "negative_controls": [
+              {
+                "detail": "Returned 1 row(s) from VizieR catalog II/328/allwise.",
+                "name": "vizier_matches_found",
+                "passed": true
+              }
+            ],
+            "output_sha256": "4e17d44d6258bd83d92a9bc921d3498f65c4033222a2905234e3632e9590d8f3",
+            "outputs": {
+              "catalog": "II/328/allwise",
+              "columns": [
+                "AllWISE",
+                "RAJ2000",
+                "DEJ2000",
+                "Im",
+                "W1mag",
+                "e_W1mag",
+                "W2mag",
+                "e_W2mag",
+                "W3mag",
+                "e_W3mag",
+                "W4mag",
+                "e_W4mag",
+                "Jmag",
+                "e_Jmag",
+                "Hmag",
+                "e_Hmag",
+                "Kmag",
+                "e_Kmag",
+                "ccf",
+                "ex"
+              ],
+              "row_count": 1
+            },
+            "provider_refs": [
+              {
+                "catalog": "II/328/allwise",
+                "name": "CDS VizieR CfA Mirror",
+                "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+              }
+            ],
+            "receipt_sha256": "621e5ab24b4af4716f5c2c526bbc9416d8cd175a8fc87a5ac60bd2f64170049f",
+            "replay_command": "toorus call vizier.catalog.query",
+            "schema_version": "toorus.empirical_receipt.v1"
+          },
+          "verified": true
+        },
+        "lamost": {
+          "receipt": {
+            "claim_boundary": {
+              "evidence_kind": "archive",
+              "unestablished": "Does not by itself constitute physical confirmation, causal proof, or independent fresh instrument acquisition outside the recorded query scope.",
+              "unverified": "Systematic cross-catalog astrometric offsets or unindexed table partitions.",
+              "verified": "Live CDS VizieR cone search on catalog V/156/dr7lrs normalized from ASU-TSV to JSON."
+            },
+            "claim_scope": "vizier_catalog_cone_search",
+            "created_at": "2026-12-17T20:46:27.120931Z",
+            "endpoint_id": "vizier.catalog.query",
+            "evidence_kind": "archive",
+            "input_sha256": "70bae3c8d6839c6ba7ef2498f5753b2c125cfacc55949fc1aaa097a37145dba4",
+            "inputs": {
+              "catalog": "V/156/dr7lrs",
+              "dec": 50.952374,
+              "limit": 2,
+              "ra": 171.923211,
+              "radius_arcsec": 6.0
+            },
+            "negative_controls": [
+              {
+                "detail": "Returned 0 row(s) from VizieR catalog V/156/dr7lrs.",
+                "name": "vizier_matches_found",
+                "passed": false
+              }
+            ],
+            "output_sha256": "3d65a07f44729606206511e0861e404a0a9a2b3d061929d2458ca2b02282fa4d",
+            "outputs": {
+              "catalog": "V/156/dr7lrs",
+              "columns": [],
+              "row_count": 0
+            },
+            "provider_refs": [
+              {
+                "catalog": "V/156/dr7lrs",
+                "name": "CDS VizieR CfA Mirror",
+                "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+              }
+            ],
+            "receipt_sha256": "e1aa082d61146e20432855645c3548c8e44ed57d6c2d326e124c3eca6dfdbb6a",
+            "replay_command": "toorus call vizier.catalog.query",
+            "schema_version": "toorus.empirical_receipt.v1"
+          },
+          "verified": true
+        },
+        "galex": {
+          "receipt": {
+            "claim_boundary": {
+              "evidence_kind": "archive",
+              "unestablished": "Does not by itself constitute physical confirmation, causal proof, or independent fresh instrument acquisition outside the recorded query scope.",
+              "unverified": "Systematic cross-catalog astrometric offsets or unindexed table partitions.",
+              "verified": "Live CDS VizieR cone search on catalog II/335/galex_ais normalized from ASU-TSV to JSON."
+            },
+            "claim_scope": "vizier_catalog_cone_search",
+            "created_at": "2026-12-17T20:46:29.575096Z",
+            "endpoint_id": "vizier.catalog.query",
+            "evidence_kind": "archive",
+            "input_sha256": "ffc9101944b0581d4a9580eee2a165c990eec9b18ecfb0183b36094d33fbf00f",
+            "inputs": {
+              "catalog": "II/335/galex_ais",
+              "dec": 50.952374,
+              "limit": 2,
+              "ra": 171.923211,
+              "radius_arcsec": 6.0
+            },
+            "negative_controls": [
+              {
+                "detail": "Returned 0 row(s) from VizieR catalog II/335/galex_ais.",
+                "name": "vizier_matches_found",
+                "passed": false
+              }
+            ],
+            "output_sha256": "3d3d47c5ef104772a51390e8ac301e3e482633243f824bbef902813fdd85c9d1",
+            "outputs": {
+              "catalog": "II/335/galex_ais",
+              "columns": [],
+              "row_count": 0
+            },
+            "provider_refs": [
+              {
+                "catalog": "II/335/galex_ais",
+                "name": "CDS VizieR CfA Mirror",
+                "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
+              }
+            ],
+            "receipt_sha256": "1075e934b135a943f8eb60d7d860ee11da0fb89864e84caa4694be820a707058",
+            "replay_command": "toorus call vizier.catalog.query",
+            "schema_version": "toorus.empirical_receipt.v1"
+          },
+          "verified": true
+        }
+      },
+      "followup_ephemeris_2027_2029": {
+        "next_periastron_utc": "2027-07-04",
+        "rv_max_date_utc": "2027-04-23",
+        "rv_max_offset_kms": 23.27,
+        "rv_min_date_utc": "2027-08-08",
+        "rv_min_offset_kms": -31.05,
+        "predicted_delta_rv_kms": 54.33
+      }
+    }
+  ],
+  "attribution_note": "Catalog triage credit: These dark-companion candidates were also automatically triaged in the GAMS DR4 binary catalog (Shahaf, El-Badry, Mazeh et al., Dec 2026, arXiv:2612.15890). This file preserves independent CDS VizieR cross-matches (SDSS DR16, AllWISE, LAMOST DR7 LRS, GALEX AIS) and 2027-2029 RV follow-up ephemerides for targets that remain individually unstudied.",
+  "sanitization_note": "Ephemeral tunnel URL removed prior to public archival."
+}
